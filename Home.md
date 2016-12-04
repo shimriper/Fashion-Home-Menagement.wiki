@@ -1,4 +1,4 @@
-<img src="https://github.com/shimriper/Fashion-Home-Menagement/tree/master/DOC/Images/logo.png?v=3&s=100" width ="350" height="130">
+<img src="https://github.com/shimriper/Fashion-Home-Menagement/blob/master/DOC/Images/logo.png?v=3&s=100" width ="350" height="130">
 
 #Fashion home TAMAR PERETZ 
 ##Fashion Home Management App
