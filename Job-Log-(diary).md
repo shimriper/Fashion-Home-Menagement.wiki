@@ -1,0 +1,5 @@
+##For Fashion Home Management App
+
+20/10/2016 - Introductory meeting : Understanding the problem - thinking about the system.
+28/10/2016 - Matching expectations.
+02/11/2016 - Suggestion stage.
