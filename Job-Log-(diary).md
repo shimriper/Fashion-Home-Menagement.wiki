@@ -4,6 +4,6 @@
 <br>
 28/10/2016 - Matching expectations.
 <br>
-02/11/2016 - Suggestion stage.
+02/11/2016 - Suggestion stage:start work.
 <br>
 04/12/2016 - Suggestion stage: End stage
