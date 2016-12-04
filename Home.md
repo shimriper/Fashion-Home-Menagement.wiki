@@ -7,7 +7,7 @@
 ## Please visit our [live application](http://,,,,,,,,,,,,/)
 
 Our Email
-Fashion_Home_M@gmail.com
+fashionhomemanag@gmail.com
 
 ## Disclaimer
 This project is developed as part of the requirements for a [software engineering - final project] at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
