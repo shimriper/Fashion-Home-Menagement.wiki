@@ -6,3 +6,4 @@
 <br>
 02/11/2016 - Suggestion stage.
 <br>
+04/12/2016 - Suggestion stage: End stage
