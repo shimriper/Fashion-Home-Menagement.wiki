@@ -7,3 +7,7 @@
 02/11/2016 - Suggestion stage:start work.
 <br>
 04/12/2016 - Suggestion stage: End stage
+<br>
+12/12/2016 - Getting Started prototype:Distribution of tasks until next week.
+             Shimri & Amiram: login page and design. 
+           
