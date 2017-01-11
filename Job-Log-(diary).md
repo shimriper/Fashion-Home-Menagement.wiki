@@ -14,4 +14,9 @@
 <br>
 19/12/2016 - Create collections (users & bride) in MongoDB and characterizing them.
 <br>
-
+           
+<br>
+11/01/2016 - finel login user and post messages (forum) 
+<br>
+11/01/2016 - get fitback from tamar
+<br>
