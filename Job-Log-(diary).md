@@ -16,7 +16,10 @@
 <br>
            
 <br>
-11/01/2016 - finel login user and post messages (forum) 
+11/01/2017 - finel login user and post messages (forum) 
 <br>
-11/01/2016 - get fitback from tamar
+11/01/2017 - get fitback from tamar
+<br>
+20/01/2017 - meeting with the client, show her the prototype.
+
 <br>
