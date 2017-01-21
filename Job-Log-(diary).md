@@ -9,11 +9,9 @@
 04/12/2016 - Suggestion stage: End stage
 <br>
 12/12/2016 - Getting Started prototype:Distribution of tasks until next week.
-             Shimri & Amiram: login page and design. 
-           
+             Shimri & Amiram: login page and design.     
 <br>
 19/12/2016 - Create collections (users & bride) in MongoDB and characterizing them.
-<br>
            
 <br>
 11/01/2017 - finel login user and post messages (forum) 
@@ -21,5 +19,6 @@
 11/01/2017 - get fitback from tamar
 <br>
 20/01/2017 - meeting with the client, show her the prototype.
-
+<br>
+22/01/2017 - meeting with the client to planing the payment page.
 <br>
