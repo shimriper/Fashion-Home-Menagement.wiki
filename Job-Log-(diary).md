@@ -24,5 +24,5 @@
 <br>
 Finish creating a scheme of payments.
 DB retrieval and presentation of data on a page.
-Continued Page Design "Customer First" with Tamar.
+Continued Page Design "Customer" with Tamar.
 <br>
