@@ -22,3 +22,7 @@
 <br>
 22/01/2017 - meeting with the client to planing the payment page.
 <br>
+Finish creating a scheme of payments.
+DB retrieval and presentation of data on a page.
+Continued Page Design "Customer First" with Tamar.
+<br>
