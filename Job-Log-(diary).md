@@ -26,3 +26,5 @@
 DB retrieval and presentation of data on a page.
 Continued Page Design "Customer" with Tamar.
 <br>
+29/01/2017 - meeting with Tamar - Continue planning system and other functions at the request of Tamar.
+Adding dress sizes according to customer needs.
