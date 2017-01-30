@@ -32,3 +32,5 @@ Adding dress sizes according to customer needs.
 <br>
 30/01/2017 - meeting with Shay - During the meeting we presented the prototype and got from Shay postive comments about the prototype.
 Shay Instructed us about the continuation of the project and forms.
+<br>
+30/01/2017 - Buliding a sizes screen and his functionality. Adding bride sizes in the server, update and delete sizes.
