@@ -28,5 +28,7 @@ Continued Page Design "Customer" with Tamar.
 <br>
 29/01/2017 - meeting with Tamar - Continue planning system and other functions at the request of Tamar.
 Adding dress sizes according to customer needs.
-<br>29/01/2017 - meeting with Shay - During the meeting we presented the prototype and got from Shay postive comments about the prototype.
+
+<br>
+30/01/2017 - meeting with Shay - During the meeting we presented the prototype and got from Shay postive comments about the prototype.
 Shay Instructed us about the continuation of the project and forms.
