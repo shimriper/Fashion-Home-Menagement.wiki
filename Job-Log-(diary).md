@@ -34,3 +34,7 @@ Adding dress sizes according to customer needs.
 Shay Instructed us about the continuation of the project and forms.
 <br>
 30/01/2017 - Buliding a sizes screen and his functionality. Adding bride sizes in the server, update and delete sizes.
+<br>
+02/02/2017 - finish the sizes screen and start building the dresses screen.
+<br> 
+04/02/2017 - finish the dresses screen. 
