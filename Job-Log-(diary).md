@@ -38,3 +38,5 @@ Shay Instructed us about the continuation of the project and forms.
 02/02/2017 - finish the sizes screen and start building the dresses screen.
 <br> 
 04/02/2017 - finish the dresses screen. 
+<br>
+06/02/2017 - finish payments screen test and prototype doc. Present the project to Tamar Peretz
