@@ -45,4 +45,4 @@ Shay Instructed us about the continuation of the project and forms.
 <br>
 19/03/2017 - meeting with tamar - preparing the stage page of dresses.
 <br>
-27/3/2017 - clarifications and tasks for continued the project.
+27/03/2017 - clarifications and tasks for continued the project.
