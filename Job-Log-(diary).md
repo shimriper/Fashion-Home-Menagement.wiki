@@ -44,5 +44,5 @@ Shay Instructed us about the continuation of the project and forms.
 12/02/2017 - finish prototype. 
 <br>
 19/03/2017 - meeting with tamar - preparing the stage page of dresses.
-
-
+<br>
+27/3/2017 - clarifications and tasks for continued the project.
