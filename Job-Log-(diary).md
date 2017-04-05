@@ -48,3 +48,6 @@ Shay Instructed us about the continuation of the project and forms.
 27/03/2017 - clarifications and tasks for continued the project.
 <br>
 03/04/2017 - meeting with Shay - During the meeting we presented the app and got from Shay postive comments about the app.
+<br>
+05/04/2017 - meeting with Tamar- During the meeting we presented the app and got from Tamar postive comments about the app.
+we planing the report from the web
