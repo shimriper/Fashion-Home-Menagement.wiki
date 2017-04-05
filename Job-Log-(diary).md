@@ -46,3 +46,5 @@ Shay Instructed us about the continuation of the project and forms.
 19/03/2017 - meeting with tamar - preparing the stage page of dresses.
 <br>
 27/03/2017 - clarifications and tasks for continued the project.
+<br>
+03/04/2017 - meeting with Shay - During the meeting we presented the app and got from Shay postive comments about the app.
