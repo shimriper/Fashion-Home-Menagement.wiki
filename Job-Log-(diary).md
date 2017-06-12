@@ -53,4 +53,7 @@ Shay Instructed us about the continuation of the project and forms.
 we planing the report from the web
 
 15/05/2017 - meeting with Tamar- During the meeting we presented the app and got from Tamar postive comments about the app.
+<br>
 12/06/2017 - meeting with Tamar- During the meeting we presented the app and the admin page.
+<br>
+12/06/2017 - shimri and amiran planing the final project.
