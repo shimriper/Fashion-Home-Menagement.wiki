@@ -57,5 +57,6 @@ we planing the report from the web
 12/06/2017 - meeting with Tamar- During the meeting we presented the app and the admin page.
 <br>
 12/06/2017 - shimri and amiran planing the final project.
+<br>
 16/06/2017 - we receive feedback from tamar about the app, after we deploy the site.
  
